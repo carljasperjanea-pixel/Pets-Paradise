@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet’s Paradise - A Loving Goodbye</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                bg: '#F9F7F2',       // Warm Alabaster
+                primary: '#8D7B68',  // Muted Taupe
+                dark: '#4A4036',     // Deep Charcoal
+                gold: '#D4C4A8',     // Muted Gold
+                secondary: '#E8DFF5', // Soft Lavender
+                mauve: '#968c8c',    // Dusty Mauve from reference image
+              }
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'serif'],
+              body: ['"Lora"', 'serif'],
+              sans: ['"Inter"', 'sans-serif'],
+              script: ['"Great Vibes"', 'cursive'],
+            },
+            backgroundImage: {
+              'rainbow-soft': 'linear-gradient(to right, #E8DFF5, #FCE1E4, #FCF4DD)',
+              'rainbow-arc': 'conic-gradient(from 180deg at 50% 100%, #E8DFF5 0deg, #FCE1E4 45deg, #FCF4DD 90deg, #E8DFF5 135deg, #FCE1E4 180deg)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #F9F7F2;
+        color: #4A4036;
+      }
+      .fade-in {
+        animation: fadeIn 1.2s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .rainbow-curve {
+        background: linear-gradient(
+          to right, 
+          rgba(232, 223, 245, 0.6), 
+          rgba(252, 225, 228, 0.6), 
+          rgba(252, 244, 221, 0.6), 
+          rgba(199, 233, 192, 0.4),
+          rgba(167, 215, 231, 0.4)
+        );
+        filter: blur(20px);
+      }
+      @keyframes marquee {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
+      }
+      .animate-marquee {
+        animation: marquee 30s linear infinite;
+        display: flex; /* Ensure flex behavior */
+        width: 200%; /* Ensure content is duplicated for smooth loop */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.574.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
