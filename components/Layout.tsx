@@ -28,7 +28,7 @@ const Layout = ({ children }: { children?: React.ReactNode }) => {
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-2xl font-semibold tracking-wide block leading-none text-brand-dark">Pet’s Paradise</span>
-                <span className="font-script text-lg text-brand-primary mt-1 transform -rotate-2">Because They're Family</span>
+                <span className="font-script text-lg text-brand-primary mt-0">Because They're Family</span>
               </div>
             </Link>
 
